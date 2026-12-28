@@ -1,6 +1,6 @@
 {
   "name": "react-utility-yard",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "A modern React component library with glassmorphic design system and theme management",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -37,18 +37,22 @@
         "default": "./dist/utils/index.cjs"
       }
     },
+    "./theme.css": "./src/theme/theme.css",
     "./tokens.css": "./src/theme/tokens.css",
     "./tokens.json": "./src/theme/tokens.json",
-    "./styles.css": "./src/styles/components.css"
+    "./styles.css": "./src/styles/components.css",
+    "./tailwind-preset": "./tailwind.preset.cjs"
   },
   "sideEffects": [
     "*.css"
   ],
   "files": [
     "dist",
+    "src/theme/theme.css",
     "src/theme/tokens.css",
     "src/theme/tokens.json",
     "src/styles/components.css",
+    "tailwind.preset.cjs",
     "LICENSE",
     "README.md"
   ],

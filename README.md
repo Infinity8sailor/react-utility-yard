@@ -29,28 +29,23 @@ npm install react-utility-yard
 
 ### 🛠 Configuration
 
-RUY leverages Tailwind CSS for its styling engine. Add the following to your `tailwind.config.js`:
+RUY provides a shared Tailwind preset and a single theme CSS entry so all your apps share the exact same dark/light obsidian & indigo glassmorphic tokens. Add the preset to your `tailwind.config.js`:
 
 ```javascript
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  presets: [require("react-utility-yard/tailwind-preset")],
   content: [
     "./src/**/*.{js,ts,jsx,tsx}",
     "./node_modules/react-utility-yard/dist/**/*.{js,ts,jsx,tsx}",
   ],
-  theme: {
-    extend: {
-      // RUY design system tokens
-    },
-  },
-  plugins: [require("@tailwindcss/forms")],
 };
 ```
 
-Import the core styles in your main entry file (e.g., `main.tsx` or `_app.tsx`):
+Import the unified theme & component styles in your main entry file (e.g., `main.tsx` or `_app.tsx`):
 
 ```typescript
-import 'react-utility-yard/dist/index.css';
+import 'react-utility-yard/theme.css';
 ```
 
 ---

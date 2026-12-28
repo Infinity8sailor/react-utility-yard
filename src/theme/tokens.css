@@ -5,8 +5,8 @@
  * Consumers override these to theme the library.
  * 
  * Usage:
- *   import 'react-utility-yard/dist/tokens.css';
- *   <ThemeProvider theme="dark"> ... </ThemeProvider>
+ *   import 'react-utility-yard/theme.css';
+ *   <ThemeProvider defaultTheme="dark"> ... </ThemeProvider>
  */
 
 /* ─── Dark Theme (Default) ─── */
@@ -138,6 +138,7 @@
 
   --ruy-glass-bg: rgba(255, 255, 255, 0.4);
   --ruy-glass-border: rgba(255, 255, 255, 0.8);
+  --ruy-glass-ring: rgba(79, 70, 229, 0.45);
   --ruy-glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
   
   --ruy-text-primary: #0f172a;

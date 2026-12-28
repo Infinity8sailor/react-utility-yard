@@ -1,0 +1,49 @@
+/*
+ * React Utility Yard — Unified Theme Entry
+ *
+ * Single drop-in import for consuming apps:
+ *   import 'react-utility-yard/theme.css';
+ */
+@import './tokens.css';
+@import '../styles/components.css';
+
+/* ─── Opt-in App Shell Utilities ─── */
+.ruy-selection ::selection,
+.ruy-selection::selection {
+  background-color: var(--ruy-accent-muted);
+  color: var(--ruy-text-primary);
+}
+
+.ruy-window-transparent,
+.ruy-window-transparent #root {
+  background-color: transparent !important;
+}
+
+.ruy-scrollbars ::-webkit-scrollbar,
+.ruy-scrollbars::-webkit-scrollbar {
+  width: 6px;
+  height: 5px;
+}
+
+.ruy-scrollbars ::-webkit-scrollbar-track,
+.ruy-scrollbars::-webkit-scrollbar-track {
+  background-color: rgba(15, 15, 25, 0.35);
+  border-radius: var(--ruy-radius-full);
+}
+
+[data-theme="light"] .ruy-scrollbars ::-webkit-scrollbar-track,
+[data-theme="light"] .ruy-scrollbars::-webkit-scrollbar-track {
+  background-color: rgba(15, 23, 42, 0.06);
+}
+
+.ruy-scrollbars ::-webkit-scrollbar-thumb,
+.ruy-scrollbars::-webkit-scrollbar-thumb {
+  border-radius: var(--ruy-radius-full);
+  background: linear-gradient(180deg, var(--ruy-accent-muted), var(--ruy-accent));
+  border: 1px solid var(--ruy-border-color);
+}
+
+.ruy-scrollbars ::-webkit-scrollbar-thumb:hover,
+.ruy-scrollbars::-webkit-scrollbar-thumb:hover {
+  background: var(--ruy-accent);
+}
