@@ -448,7 +448,7 @@ export const ComponentGallery: Story = {
 
         {/* Footer */}
         <footer style={{ marginTop: '8rem', textAlign: 'center', opacity: 0.5 }}>
-          <p>© 2026 React Utility Yard. Designed for the Admin-IO Ecosystem.</p>
+          <p>© 2026 React Utility Yard. Glassmorphic React Design System.</p>
         </footer>
       </div>
     );

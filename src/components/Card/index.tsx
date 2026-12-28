@@ -77,15 +77,6 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(
         style={baseStyle}
         {...props}
       >
-        {/* We inject some pure CSS for the hover effect so we don't need JS events */}
-        {hoverable && (
-          <style dangerouslySetInnerHTML={{__html: `
-            .ruy-card-hoverable:hover {
-              transform: translateY(-2px);
-              box-shadow: var(--ruy-shadow-lg);
-            }
-          `}} />
-        )}
         {children}
       </div>
     );

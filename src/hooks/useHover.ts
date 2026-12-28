@@ -17,7 +17,6 @@ export const useHover = (ref: RefObject<HTMLElement>) => {
         node.removeEventListener('mouseout', off);
       };
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ref.current]);
 
   return { ref, isHovered: value };

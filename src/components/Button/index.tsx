@@ -50,7 +50,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       onclick,
       onkeydown,
       z_id,
-      icon,
+      icon: _icon,
       onClick,
       onKeyDown,
       style,

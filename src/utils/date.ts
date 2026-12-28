@@ -48,3 +48,18 @@ export function daysBetween(start: Date | string | number, end: Date | string | 
   const diff = Math.round((e.getTime() - s.getTime()) / msPerDay);
   return Math.max(0, diff);
 }
+
+
+/**
+ * Formats a duration in hours into a compact human string (e.g., "2h 45m" or "32m").
+ */
+export function formatDuration(elapsedHours: number): string {
+  if (!Number.isFinite(elapsedHours) || elapsedHours <= 0) return '0m';
+  if (elapsedHours < 1) {
+    return `${Math.round(elapsedHours * 60)}m`;
+  }
+  const hours = Math.floor(elapsedHours);
+  const mins = Math.round((elapsedHours % 1) * 60);
+  if (mins === 60) return `${hours + 1}h`;
+  return mins > 0 ? `${hours}h ${mins}m` : `${hours}h`;
+}

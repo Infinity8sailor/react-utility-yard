@@ -1,6 +1,5 @@
 import { forwardRef, useRef } from 'react';
 import { Button } from '../Button/index';
-import { Spinner } from '../Loading/loading';
 
 export interface SearchBarProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'onChange'> {
   /** Current input value */
@@ -65,8 +64,6 @@ export const SearchBar = forwardRef<HTMLDivElement, SearchBarProps>(
     ]
       .filter(Boolean)
       .join(' ');
-
-    const iconSize = size === 'sm' ? 16 : size === 'lg' ? 24 : 20;
 
     return (
       <div className="ruy-searchbar-wrapper" style={{ width: '100%' }}>

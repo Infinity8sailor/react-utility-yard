@@ -126,6 +126,8 @@ export {
   useClickOutside,
   useKeyPress,
   useMediaQuery,
+  useDebounce,
+  useLocalStorage,
 } from './hooks/index';
 
 // ── Pure Utilities ──
@@ -138,5 +140,12 @@ export {
   isSameLocalDay,
   formatRelativeDay,
   daysBetween,
+  formatDuration,
+  formatBytes,
+  registerSingletonInterval,
+  clearSingletonInterval,
+  clearAllSingletonIntervals,
+  getActiveSingletonIntervalKeys,
   safeStorage,
+  safeHref,
 } from './utils/index';

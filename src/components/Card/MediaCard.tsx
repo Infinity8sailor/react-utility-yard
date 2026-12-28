@@ -1,4 +1,4 @@
-import React, { HTMLAttributes, forwardRef } from 'react';
+import React, { forwardRef } from 'react';
 import { Card, CardProps } from './index';
 
 export interface MediaCardProps extends CardProps {

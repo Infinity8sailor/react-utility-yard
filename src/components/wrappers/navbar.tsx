@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { safeHref } from '../../utils/url';
 
 // --- NavBar Container ---
 export interface NavBarProps {
@@ -103,13 +104,6 @@ export function NavBar({
           </motion.div>
         )}
       </AnimatePresence>
-
-      <style dangerouslySetInnerHTML={{ __html: `
-        @media (max-width: 768px) {
-          .ruy-navbar-desktop { display: none !important; }
-          .ruy-navbar-toggle { display: block !important; }
-        }
-      `}} />
     </nav>
   );
 }
@@ -126,10 +120,12 @@ export function NavItem({
   active = false,
   className = '',
   style,
+  href,
   ...props
 }: NavItemProps) {
   return (
     <a
+      href={safeHref(href)}
       className={`ruy-navitem ${active ? 'active' : ''} ${className}`}
       style={{
         textDecoration: 'none',

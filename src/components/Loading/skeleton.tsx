@@ -40,54 +40,6 @@ export function Skeleton({
         ...style,
       }}
       {...props}
-    >
-      {/* We inject shimmer animation CSS directly to keep component self-contained */}
-      {animation === 'shimmer' && (
-        <>
-          <style dangerouslySetInnerHTML={{__html: `
-            @keyframes shimmer {
-              0% { transform: translateX(-100%); }
-              100% { transform: translateX(100%); }
-            }
-            .ruy-skeleton-shimmer::after {
-              content: '';
-              position: absolute;
-              top: 0;
-              left: 0;
-              width: 100%;
-              height: 100%;
-              background: linear-gradient(
-                90deg,
-                transparent,
-                rgba(255, 255, 255, 0.12),
-                transparent
-              );
-              animation: shimmer 2s infinite;
-            }
-            [data-theme="light"] .ruy-skeleton-shimmer::after {
-              background: linear-gradient(
-                90deg,
-                transparent,
-                rgba(0, 0, 0, 0.05),
-                transparent
-              );
-            }
-          `}} />
-        </>
-      )}
-      {animation === 'pulse' && (
-        <>
-          <style dangerouslySetInnerHTML={{__html: `
-            @keyframes pulse {
-              0%, 100% { opacity: 1; }
-              50% { opacity: 0.5; }
-            }
-            .ruy-skeleton-pulse {
-              animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-            }
-          `}} />
-        </>
-      )}
-    </div>
+    />
   );
 }

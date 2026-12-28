@@ -533,7 +533,7 @@ npm run build
 npm publish --access public
 ```
 
-### 7. Consumer Update (Admin-IO)
+### 7. Consumer Update
 
 ```bash
 npm i react-utility-yard@latest
@@ -569,7 +569,7 @@ All components must use these tokens — never hardcode colors:
 
 ---
 
-> **Note for implementing agent**: After publishing `2.1.0`, update the consumer app (`Admin-IO`) to replace
+> **Note for implementing agent**: After publishing `2.1.0`, update the consumer app to replace
 > inline empty-state patterns with `<EmptyState>`, Smart Add bars with `<SearchBar>`, and
 > metadata chips with `<StatLabel>`. These replacements are straightforward find-and-replace
-> operations in the Travel module files.
+> operations.
