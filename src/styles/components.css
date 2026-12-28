@@ -2,10 +2,16 @@
  * React Utility Yard — Component Styles
  * Base styles for all components, referencing CSS custom properties from tokens.css.
  */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
 
 *, *::before, *::after {
   box-sizing: border-box;
+}
+
+/* ─── Tinted Card Hover ─── */
+.ruy-tinted-card.ruy-card-hoverable[data-has-tint="true"]:hover {
+  border-color: rgba(var(--ruy-tint-rgb), 0.5) !important;
+  box-shadow: 0 12px 40px rgba(var(--ruy-tint-rgb), 0.15) !important;
+  background: linear-gradient(135deg, rgba(var(--ruy-tint-rgb), 0.16), rgba(var(--ruy-tint-rgb), 0.06)) !important;
 }
 
 /* ─── Button ─── */

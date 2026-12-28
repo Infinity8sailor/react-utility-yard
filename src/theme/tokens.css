@@ -23,9 +23,10 @@
 
   /* ── Glass ── */
   --ruy-glass-blur: 24px;
-  --ruy-glass-saturation: 200%;
-  --ruy-glass-bg: rgba(0, 0, 0, 0.75);
-  --ruy-glass-border: rgba(255, 255, 255, 0.18);
+  --ruy-glass-saturation: 180%;
+  --ruy-glass-bg: rgba(2, 6, 23, 0.75);
+  --ruy-glass-border: rgba(255, 255, 255, 0.14);
+  --ruy-glass-ring: rgba(34, 211, 238, 0.65);
   --ruy-glass-shadow: 0 12px 48px rgba(0, 0, 0, 0.7);
 
   /* ── Typography ── */
