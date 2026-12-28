@@ -55,6 +55,11 @@ export {
   SearchBar,
   StatLabel,
   GlassyText,
+  AvatarBadge,
+  DataTable,
+  SegmentedControl,
+  StatCard,
+  Textarea,
 } from './components/index';
 
 export type {
@@ -104,6 +109,14 @@ export type {
   SearchBarProps,
   StatLabelProps,
   GlassyTextProps,
+  AvatarBadgeProps,
+  AvatarStatus,
+  DataTableProps,
+  DataTableColumn,
+  SegmentedControlProps,
+  SegmentedOption,
+  StatCardProps,
+  TextareaProps,
 } from './components/index';
 
 // ── Hooks ──

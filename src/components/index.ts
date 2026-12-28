@@ -80,3 +80,18 @@ export type { StatLabelProps } from './StatLabel/index';
 
 export { GlassyText } from './GlassyText/index';
 export type { GlassyTextProps } from './GlassyText/index';
+
+export { AvatarBadge } from './AvatarBadge/index';
+export type { AvatarBadgeProps, AvatarStatus } from './AvatarBadge/index';
+
+export { DataTable } from './DataTable/index';
+export type { DataTableProps, DataTableColumn } from './DataTable/index';
+
+export { SegmentedControl } from './SegmentedControl/index';
+export type { SegmentedControlProps, SegmentedOption } from './SegmentedControl/index';
+
+export { StatCard } from './StatCard/index';
+export type { StatCardProps } from './StatCard/index';
+
+export { Textarea } from './Textarea/index';
+export type { TextareaProps } from './Textarea/index';
